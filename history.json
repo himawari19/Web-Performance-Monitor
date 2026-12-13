@@ -3803,5 +3803,14 @@
     "best_practices": 92,
     "seo": 100,
     "run_at_utc": "2026-12-12T12:02:24Z"
+  },
+  {
+    "url": "https://www.nutriclub.co.id",
+    "strategy": "mobile",
+    "performance": 85,
+    "accessibility": 84,
+    "best_practices": 92,
+    "seo": 100,
+    "run_at_utc": "2026-12-13T09:51:45Z"
   }
 ]
