@@ -3876,5 +3876,14 @@
     "seo": 100,
     "retry_attempts": 3,
     "run_at_utc": "2026-12-20T01:34:18Z"
+  },
+  {
+    "url": "https://www.nutriclub.co.id",
+    "strategy": "mobile",
+    "performance": 76,
+    "accessibility": 84,
+    "best_practices": 92,
+    "seo": 100,
+    "run_at_utc": "2026-12-21T01:42:53Z"
   }
 ]
